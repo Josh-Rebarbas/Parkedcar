@@ -1,0 +1,4 @@
+<resources>
+    <!-- Step 2: paste your Google Maps API key here -->
+    <string name="google_maps_key">AIzaSyCVzjoMhL65QjGMTXEORGnr0nctM1k3PHw</string>
+</resources>
